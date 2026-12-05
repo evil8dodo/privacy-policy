@@ -1,0 +1,62 @@
+Privacy Policy for Top GTA VI Moments Publisher
+
+Effective Date: December 5, 2026
+Website: https://[yourdomain.com]
+Contact Email: evil8dodo@gmail.com
+
+1. Overview
+
+Top GTA VI Moments Publisher ("we," "our," or "the Application") is a video processing and publishing tool designed to format gaming highlight clips and upload them to an authorized YouTube channel (including Top GTA VI Moments) using the YouTube Data API v3.
+
+This Privacy Policy explains what information the Application accesses, how that information is used and stored, and how you can revoke access or delete your data.
+
+2. Information We Access via Google APIs
+
+When you authorize Top GTA VI Moments Publisher with your Google account, the Application requests only the following Google OAuth 2.0 scope:
+
+https://www.googleapis.com/auth/youtube.upload — Allows the Application to upload videos and set video metadata (title, description, tags, category, privacy status, and scheduled publish time) on your authorized YouTube channel.
+
+We do not request access to your Gmail, Google Drive, Contacts, Calendar, watch history, private messages, or any unrelated Google account data.
+
+3. How We Use Google User Data
+
+Google user data and OAuth credentials are used strictly to:
+
+Authenticate with the YouTube Data API v3 on your behalf.
+Upload formatted video files and associated metadata to your authorized YouTube channel.
+
+We do not:
+
+Sell, rent, trade, or transfer Google user data to any third parties, advertisers, or data brokers.
+Use Google user data for targeted advertising, profiling, or marketing.
+Use Google user data to develop, improve, or train generalized AI or machine learning models.
+4. Data Storage, Security, and Retention
+OAuth Credentials: OAuth 2.0 access and refresh tokens are stored locally on the operator's private environment (token.json or environment variables) with restricted file access and are transmitted exclusively over encrypted HTTPS connections to official Google endpoints (oauth2.googleapis.com and googleapis.com).
+Temporary Media Files: Source and processed video files are stored temporarily during processing and automatically deleted immediately after upload completes.
+Upload History: A local record (uploaded_clips.json) stores public source clip IDs and resulting YouTube video IDs solely to prevent duplicate uploads.
+Retention: OAuth tokens are retained only for as long as you choose to keep the Application authorized.
+5. Third-Party Services
+
+The Application interacts with:
+
+YouTube Data API Services — By using the Application to upload to YouTube, you are also bound by the YouTube Terms of Service and the Google Privacy Policy.
+Twitch Helix API — Used solely to retrieve public game clip metadata (no Google user data is ever shared with Twitch).
+6. Revoking Access & Deleting Your Data
+
+You can revoke Top GTA VI Moments Publisher's access to your Google account at any time by:
+
+Visiting your Google Account Third-Party Connections page and removing Top GTA VI Moments Publisher.
+Deleting the local token.json file (or removing the YOUTUBE_REFRESH_TOKEN environment variable) from your system.
+Contacting us at evil8dodo@gmail.com to request confirmation of data deletion.
+7. Google API Services User Data Policy (Limited Use)
+
+Top GTA VI Moments Publisher's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.
+
+8. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised Effective Date.
+
+9. Contact Us
+
+If you have any questions about this Privacy Policy or how data is handled, please contact:
+evil8dodo@gmail.com
